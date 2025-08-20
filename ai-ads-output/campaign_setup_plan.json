@@ -1,0 +1,512 @@
+{
+    "product_name": "AuraFlow Pro Wireless Earbuds",
+    "plan_generated_for_platforms": [
+        "Amazon",
+        "Walmart"
+    ],
+    "campaigns": [
+        {
+            "campaign_name": "AMZ_SP_KW_Broad_ValueConcept_Discovery",
+            "platform": "Amazon",
+            "campaign_type": "Sponsored Products",
+            "budget": 60.0,
+            "budget_type": "daily",
+            "start_date": "2024-07-01",
+            "end_date": null,
+            "bidding_strategy": "Dynamic bids - down only",
+            "ad_groups": [
+                {
+                    "ad_group_name": "AG_AFPRO_Value_Broad",
+                    "keywords": [
+                        {
+                            "keyword": "wireless earbuds",
+                            "match_type": "broad",
+                            "suggested_bid": 1.25
+                        },
+                        {
+                            "keyword": "noise cancelling earbuds",
+                            "match_type": "broad",
+                            "suggested_bid": 1.1
+                        },
+                        {
+                            "keyword": "spatial audio headphones",
+                            "match_type": "broad",
+                            "suggested_bid": 0.9
+                        },
+                        {
+                            "keyword": "bluetooth earbuds",
+                            "match_type": "broad",
+                            "suggested_bid": 1.0
+                        },
+                        {
+                            "keyword": "affordable wireless earbuds",
+                            "match_type": "broad",
+                            "suggested_bid": 0.85
+                        }
+                    ],
+                    "ads": [
+                        {
+                            "product_sku": "AURAPRO-EB-001",
+                            "headline": "AuraFlow Pro: Premium ANC & Spatial Audio for Less.",
+                            "description": "Immerse yourself in pure sound with AuraFlow Pro Wireless Earbuds. Featuring advanced Active Noise Cancellation and breathtaking Spatial Audio, you'll experience every note and beat like never before. Designed for comfort and engineered for value, AuraFlow Pro brings premium audio within reach."
+                        }
+                    ],
+                    "targeting_notes": "Focus on broad discovery for core value proposition. Monitor search terms for exact match opportunities and negative keywords."
+                }
+            ],
+            "campaign_notes": "Initial discovery campaign for broad reach. Budget is approx 28% of total SP budget. Prioritize data collection."
+        },
+        {
+            "campaign_name": "AMZ_SP_KW_Phrase_HybridConcept",
+            "platform": "Amazon",
+            "campaign_type": "Sponsored Products",
+            "budget": 60.0,
+            "budget_type": "daily",
+            "start_date": "2024-07-01",
+            "end_date": null,
+            "bidding_strategy": "Dynamic bids - down only",
+            "ad_groups": [
+                {
+                    "ad_group_name": "AG_AFPRO_Value_Phrase",
+                    "keywords": [
+                        {
+                            "keyword": "wireless earbuds",
+                            "match_type": "phrase",
+                            "suggested_bid": 1.5
+                        },
+                        {
+                            "keyword": "noise cancelling earbuds",
+                            "match_type": "phrase",
+                            "suggested_bid": 1.4
+                        },
+                        {
+                            "keyword": "airpods pro alternative",
+                            "match_type": "phrase",
+                            "suggested_bid": 1.3
+                        },
+                        {
+                            "keyword": "best value earbuds",
+                            "match_type": "phrase",
+                            "suggested_bid": 1.15
+                        }
+                    ],
+                    "ads": [
+                        {
+                            "product_sku": "AURAPRO-EB-001",
+                            "headline": "Don't Pay More: Get High-Fidelity Sound & ANC with AuraFlow Pro.",
+                            "description": "Tired of expensive earbuds? AuraFlow Pro offers the high-fidelity sound, powerful Active Noise Cancellation, and dynamic Spatial Audio you crave, all at a price that makes sense. Enjoy crystal-clear calls and extended playtime (40+ hours with case). Your ultimate audio upgrade starts here."
+                        }
+                    ],
+                    "targeting_notes": null
+                },
+                {
+                    "ad_group_name": "AG_AFPRO_ANC_Phrase",
+                    "keywords": [
+                        {
+                            "keyword": "active noise cancelling earbuds",
+                            "match_type": "phrase",
+                            "suggested_bid": 1.6
+                        },
+                        {
+                            "keyword": "quiet earbuds",
+                            "match_type": "phrase",
+                            "suggested_bid": 1.2
+                        },
+                        {
+                            "keyword": "travel earbuds",
+                            "match_type": "phrase",
+                            "suggested_bid": 1.1
+                        },
+                        {
+                            "keyword": "bluetooth earbuds ANC",
+                            "match_type": "phrase",
+                            "suggested_bid": 1.35
+                        }
+                    ],
+                    "ads": [
+                        {
+                            "product_sku": "AURAPRO-EB-001",
+                            "headline": "Silence the World: AuraFlow Pro Active Noise Cancelling Earbuds.",
+                            "description": "Tired of noisy commutes or distracting offices? AuraFlow Pro Wireless Earbuds feature advanced Active Noise Cancellation, creating your personal oasis of sound. Enjoy crystal-clear audio and calls, free from interruptions. Get premium quiet, without the premium price."
+                        }
+                    ],
+                    "targeting_notes": null
+                }
+            ],
+            "campaign_notes": "Refined discovery campaign targeting higher-intent phrases. Budget is approx 28% of total SP budget. Monitor performance closely."
+        },
+        {
+            "campaign_name": "AMZ_SP_KW_Exact_HighIntent_Conversion",
+            "platform": "Amazon",
+            "campaign_type": "Sponsored Products",
+            "budget": 60.0,
+            "budget_type": "daily",
+            "start_date": "2024-07-01",
+            "end_date": null,
+            "bidding_strategy": "Dynamic bids - up and down",
+            "ad_groups": [
+                {
+                    "ad_group_name": "AG_AFPRO_Exact_Core",
+                    "keywords": [
+                        {
+                            "keyword": "wireless earbuds",
+                            "match_type": "exact",
+                            "suggested_bid": 1.75
+                        },
+                        {
+                            "keyword": "noise cancelling earbuds",
+                            "match_type": "exact",
+                            "suggested_bid": 1.6
+                        },
+                        {
+                            "keyword": "spatial audio headphones",
+                            "match_type": "exact",
+                            "suggested_bid": 1.4
+                        },
+                        {
+                            "keyword": "airpods pro alternative",
+                            "match_type": "exact",
+                            "suggested_bid": 1.5
+                        }
+                    ],
+                    "ads": [
+                        {
+                            "product_sku": "AURAPRO-EB-001",
+                            "headline": "AuraFlow Pro: Premium ANC & Spatial Audio for Less.",
+                            "description": "Immerse yourself in pure sound with AuraFlow Pro Wireless Earbuds. Featuring advanced Active Noise Cancellation and breathtaking Spatial Audio, you'll experience every note and beat like never before. Designed for comfort and engineered for value, AuraFlow Pro brings premium audio within reach."
+                        }
+                    ],
+                    "targeting_notes": "Focus on high-converting, exact match terms. Add new exact keywords from search term reports regularly."
+                },
+                {
+                    "ad_group_name": "AG_AFPRO_Exact_LongTail",
+                    "keywords": [
+                        {
+                            "keyword": "long battery life earbuds",
+                            "match_type": "exact",
+                            "suggested_bid": 1.0
+                        },
+                        {
+                            "keyword": "comfortable wireless earbuds",
+                            "match_type": "exact",
+                            "suggested_bid": 0.9
+                        },
+                        {
+                            "keyword": "earbuds for gym",
+                            "match_type": "exact",
+                            "suggested_bid": 0.8
+                        },
+                        {
+                            "keyword": "ergonomic earbuds",
+                            "match_type": "exact",
+                            "suggested_bid": 0.75
+                        }
+                    ],
+                    "ads": [
+                        {
+                            "product_sku": "AURAPRO-EB-001",
+                            "headline": "Listen Longer: AuraFlow Pro with 40+ Hour Battery.",
+                            "description": "From your morning commute to your late-night workout, AuraFlow Pro keeps the music going. With an incredible 40+ hours of total playtime (with charging case) and an ergonomic design for all-day comfort, these earbuds are built for your life. Experience premium sound that lasts."
+                        }
+                    ],
+                    "targeting_notes": "Target niche, high-intent long-tail keywords. These often have lower competition and higher conversion rates."
+                }
+            ],
+            "campaign_notes": "Conversion-focused campaign for high-intent keywords. Budget is approx 28% of total SP budget. Use 'up and down' bidding for maximum conversion on proven terms."
+        },
+        {
+            "campaign_name": "AMZ_SP_ProductTargeting_Competitors_Categories",
+            "platform": "Amazon",
+            "campaign_type": "Sponsored Products",
+            "budget": 36.0,
+            "budget_type": "daily",
+            "start_date": "2024-07-01",
+            "end_date": null,
+            "bidding_strategy": "Dynamic bids - down only",
+            "ad_groups": [
+                {
+                    "ad_group_name": "AG_Competitor_ASINs",
+                    "keywords": [],
+                    "ads": [
+                        {
+                            "product_sku": "AURAPRO-EB-001",
+                            "headline": "AuraFlow Pro: Premium ANC & Spatial Audio for Less.",
+                            "description": "Don't Pay More: Get High-Fidelity Sound & ANC with AuraFlow Pro."
+                        }
+                    ],
+                    "targeting_notes": "Target specific competitor ASINs (e.g., B0BDJ32G1Q - Apple AirPods Pro 2, B0BN8N762W - Sony WF-1000XM5, B09V1G2J7K - Samsung Galaxy Buds 2 Pro). Focus on top-selling, premium competitors."
+                },
+                {
+                    "ad_group_name": "AG_Category_Targeting",
+                    "keywords": [],
+                    "ads": [
+                        {
+                            "product_sku": "AURAPRO-EB-001",
+                            "headline": "Upgrade Your Audio: AuraFlow Pro Delivers Premium Features, Not Premium Price.",
+                            "description": "Immerse yourself in pure sound with AuraFlow Pro Wireless Earbuds. Featuring advanced Active Noise Cancellation and breathtaking Spatial Audio, you'll experience every note and beat like never before."
+                        }
+                    ],
+                    "targeting_notes": "Target relevant product categories: 'Wireless Earbuds', 'Noise Cancelling Headphones', 'Bluetooth Headphones'."
+                }
+            ],
+            "campaign_notes": "Strategic targeting to capture competitor traffic and broad category browsers. Budget is approx 16% of total SP budget."
+        },
+        {
+            "campaign_name": "AMZ_SB_Brand_Awareness_ProductCollection",
+            "platform": "Amazon",
+            "campaign_type": "Sponsored Brands",
+            "budget": 43.0,
+            "budget_type": "daily",
+            "start_date": "2024-07-01",
+            "end_date": null,
+            "bidding_strategy": "Dynamic bids - down only",
+            "ad_groups": [
+                {
+                    "ad_group_name": "AG_SB_Value_Collection",
+                    "keywords": [
+                        {
+                            "keyword": "wireless earbuds",
+                            "match_type": "phrase",
+                            "suggested_bid": 1.8
+                        },
+                        {
+                            "keyword": "noise cancelling earbuds",
+                            "match_type": "phrase",
+                            "suggested_bid": 1.7
+                        },
+                        {
+                            "keyword": "affordable premium earbuds",
+                            "match_type": "phrase",
+                            "suggested_bid": 1.5
+                        },
+                        {
+                            "keyword": "AuraFlow Pro",
+                            "match_type": "exact",
+                            "suggested_bid": 2.0
+                        }
+                    ],
+                    "ads": [
+                        {
+                            "headline": "AuraFlow Pro: Premium Sound, Unbeatable Value.",
+                            "brand_logo_asset_id": "PLACEHOLDER_BRAND_LOGO_ID",
+                            "products": "AURAPRO-EB-001",
+                            "description": "Experience immersive, noise-canceling audio and spatial sound without breaking the bank. AuraFlow Pro delivers high-fidelity sound, powerful ANC, and 40+ hours playtime.",
+                            "call_to_action": "Shop Now & Save!"
+                        }
+                    ],
+                    "targeting_notes": "Link to Brand Store or product collection page. Use compelling lifestyle images."
+                },
+                {
+                    "ad_group_name": "AG_SB_ANC_Collection",
+                    "keywords": [
+                        {
+                            "keyword": "active noise cancelling headphones",
+                            "match_type": "phrase",
+                            "suggested_bid": 1.75
+                        },
+                        {
+                            "keyword": "quiet earbuds for travel",
+                            "match_type": "phrase",
+                            "suggested_bid": 1.4
+                        },
+                        {
+                            "keyword": "earbuds for focus",
+                            "match_type": "phrase",
+                            "suggested_bid": 1.2
+                        }
+                    ],
+                    "ads": [
+                        {
+                            "headline": "Silence the World: AuraFlow Pro Active Noise Cancelling Earbuds.",
+                            "brand_logo_asset_id": "PLACEHOLDER_BRAND_LOGO_ID",
+                            "products": "AURAPRO-EB-001",
+                            "description": "Tired of noisy commutes or distracting offices? AuraFlow Pro Wireless Earbuds feature advanced Active Noise Cancellation, creating your personal oasis of sound. Get premium quiet, without the premium price.",
+                            "call_to_action": "Experience ANC"
+                        }
+                    ],
+                    "targeting_notes": null
+                }
+            ],
+            "campaign_notes": "Drive brand awareness and product discovery. Budget is approx 20% of total Amazon budget. Consider A/B testing video ads here if assets become available."
+        },
+        {
+            "campaign_name": "AMZ_SD_Retargeting_Audience_Conversion",
+            "platform": "Amazon",
+            "campaign_type": "Sponsored Display",
+            "budget": 43.0,
+            "budget_type": "daily",
+            "start_date": "2024-07-01",
+            "end_date": null,
+            "bidding_strategy": "Optimize for conversions",
+            "ad_groups": [
+                {
+                    "ad_group_name": "AG_SD_Retargeting_Viewers",
+                    "keywords": [],
+                    "ads": [
+                        {
+                            "product_sku": "AURAPRO-EB-001",
+                            "headline": "Still Thinking About AuraFlow Pro?",
+                            "description": "Don't miss out on premium sound. Shop now and experience advanced ANC & Spatial Audio at an unbeatable value!"
+                        }
+                    ],
+                    "targeting_notes": "Target audiences who viewed AuraFlow Pro product pages or related products (e.g., 'wireless earbuds') in the last 30 days but did not purchase."
+                },
+                {
+                    "ad_group_name": "AG_SD_InMarket_Audio",
+                    "keywords": [],
+                    "ads": [
+                        {
+                            "product_sku": "AURAPRO-EB-001",
+                            "headline": "Upgrade Your Audio: AuraFlow Pro Delivers Premium Features, Not Premium Price.",
+                            "description": "Immerse yourself in pure sound with AuraFlow Pro Wireless Earbuds. Featuring advanced Active Noise Cancellation and breathtaking Spatial Audio, you'll experience every note and beat like never before."
+                        }
+                    ],
+                    "targeting_notes": "Target Amazon audiences in-market for 'Electronics > Audio Equipment > Headphones & Earbuds' or 'Music & Entertainment'."
+                }
+            ],
+            "campaign_notes": "Re-engage high-intent shoppers and expand reach to relevant in-market audiences. Budget is approx 20% of total Amazon budget. Focus on conversion optimization."
+        },
+        {
+            "campaign_name": "WMT_SP_Automatic_Discovery",
+            "platform": "Walmart",
+            "campaign_type": "Sponsored Products",
+            "budget": 50.0,
+            "budget_type": "daily",
+            "start_date": "2024-07-01",
+            "end_date": null,
+            "bidding_strategy": "Automatic",
+            "ad_groups": [
+                {
+                    "ad_group_name": "AG_WMT_Auto_Discovery",
+                    "keywords": [],
+                    "ads": [
+                        {
+                            "product_sku": "AURAPRO-EB-001",
+                            "headline": "AuraFlow Pro Wireless Earbuds",
+                            "description": "Premium Sound, Unbeatable Value. Shop Now!"
+                        }
+                    ],
+                    "targeting_notes": "Walmart's algorithm will automatically identify relevant search terms and audience segments. Monitor search term reports weekly to identify high-performing keywords for manual campaigns and negative keywords."
+                }
+            ],
+            "campaign_notes": "Primary discovery campaign for Walmart Connect. Budget is approx 50% of total Walmart budget. Crucial for initial data collection on Walmart's platform."
+        },
+        {
+            "campaign_name": "WMT_SP_Manual_Keyword_HighIntent",
+            "platform": "Walmart",
+            "campaign_type": "Sponsored Products",
+            "budget": 30.0,
+            "budget_type": "daily",
+            "start_date": "2024-07-01",
+            "end_date": null,
+            "bidding_strategy": "Manual",
+            "ad_groups": [
+                {
+                    "ad_group_name": "AG_WMT_Keywords_Value",
+                    "keywords": [
+                        {
+                            "keyword": "wireless headphones",
+                            "match_type": "exact",
+                            "suggested_bid": 0.8
+                        },
+                        {
+                            "keyword": "bluetooth headphones",
+                            "match_type": "phrase",
+                            "suggested_bid": 0.7
+                        },
+                        {
+                            "keyword": "cheap wireless earbuds",
+                            "match_type": "phrase",
+                            "suggested_bid": 0.6
+                        },
+                        {
+                            "keyword": "value earbuds",
+                            "match_type": "exact",
+                            "suggested_bid": 0.75
+                        }
+                    ],
+                    "ads": [
+                        {
+                            "product_sku": "AURAPRO-EB-001",
+                            "headline": "AuraFlow Pro: Premium ANC & Spatial Audio for Less.",
+                            "description": "Experience immersive, noise-canceling audio and spatial sound without breaking the bank."
+                        }
+                    ],
+                    "targeting_notes": "Keywords from AFPRO-001-VALUE concept."
+                },
+                {
+                    "ad_group_name": "AG_WMT_Keywords_ANC",
+                    "keywords": [
+                        {
+                            "keyword": "noise cancelling headphones",
+                            "match_type": "exact",
+                            "suggested_bid": 0.9
+                        },
+                        {
+                            "keyword": "noise blocking headphones",
+                            "match_type": "phrase",
+                            "suggested_bid": 0.75
+                        },
+                        {
+                            "keyword": "earbuds for studying",
+                            "match_type": "phrase",
+                            "suggested_bid": 0.65
+                        },
+                        {
+                            "keyword": "affordable ANC earbuds",
+                            "match_type": "exact",
+                            "suggested_bid": 0.8
+                        }
+                    ],
+                    "ads": [
+                        {
+                            "product_sku": "AURAPRO-EB-001",
+                            "headline": "Silence the World: AuraFlow Pro Active Noise Cancelling Earbuds.",
+                            "description": "Tired of noisy commutes or distracting offices? AuraFlow Pro Wireless Earbuds feature advanced Active Noise Cancellation..."
+                        }
+                    ],
+                    "targeting_notes": "Keywords from AFPRO-002-ANC concept."
+                }
+            ],
+            "campaign_notes": "Target high-performing keywords identified from automatic campaigns and Amazon research. Budget is approx 30% of total Walmart budget. Requires ongoing keyword optimization."
+        },
+        {
+            "campaign_name": "WMT_SP_ProductTargeting_Competitors_Categories",
+            "platform": "Walmart",
+            "campaign_type": "Sponsored Products",
+            "budget": 20.0,
+            "budget_type": "daily",
+            "start_date": "2024-07-01",
+            "end_date": null,
+            "bidding_strategy": "Manual",
+            "ad_groups": [
+                {
+                    "ad_group_name": "AG_WMT_Competitor_Products",
+                    "keywords": [],
+                    "ads": [
+                        {
+                            "product_sku": "AURAPRO-EB-001",
+                            "headline": "Don't Pay More: Get High-Fidelity Sound & ANC with AuraFlow Pro.",
+                            "description": "Tired of expensive earbuds? AuraFlow Pro offers the high-fidelity sound, powerful Active Noise Cancellation, and dynamic Spatial Audio you crave..."
+                        }
+                    ],
+                    "targeting_notes": "Target specific competitor products on Walmart.com (e.g., popular models from JBL, Skullcandy, Anker, JLab). Research top-selling wireless earbuds on Walmart."
+                },
+                {
+                    "ad_group_name": "AG_WMT_Category_Targeting",
+                    "keywords": [],
+                    "ads": [
+                        {
+                            "product_sku": "AURAPRO-EB-001",
+                            "headline": "Upgrade Your Audio: AuraFlow Pro Delivers Premium Features, Not Premium Price.",
+                            "description": "Immerse yourself in pure sound with AuraFlow Pro Wireless Earbuds. Featuring advanced Active Noise Cancellation and breathtaking Spatial Audio..."
+                        }
+                    ],
+                    "targeting_notes": "Target relevant categories on Walmart.com: 'Wireless Earbuds', 'Headphones', 'Portable Audio'."
+                }
+            ],
+            "campaign_notes": "Directly target competitor products and relevant categories on Walmart.com. Budget is approx 20% of total Walmart budget. Monitor performance of targeted products/categories."
+        }
+    ],
+    "overall_notes_and_recommendations": "This plan prioritizes the 'Premium Sound, Unbeatable Value' concept (AFPRO-001-VALUE) as the primary driver for broad reach and sales, followed by the 'Immersive Audio, Zero Distractions' (AFPRO-002-ANC) concept for specific feature targeting. The 'Comfort & Endurance' (AFPRO-003-ENDURE) concept is integrated into long-tail keyword strategies.\n\n**Key Recommendations for Implementation & Optimization:**\n1.  **Compliance First:** Ensure all ad copy adheres strictly to Amazon and Walmart guidelines. Specifically, rephrase 'Industry-leading Active Noise Cancellation' to 'Advanced Active Noise Cancellation' or 'Powerful Active Noise Cancellation'. For comparison graphics, ensure no identifiable competitor logos or distinct product features are visible; focus on generic silhouettes or feature/price comparison tables.\n2.  **Aggressive Negative Keywords:** Continuously review search term reports (daily/weekly) on both platforms and add irrelevant terms as negative exact or negative phrase keywords to prevent wasted ad spend.\n3.  **Bid Optimization:** Suggested bids are starting points. Adjust bids frequently based on ACOS/ROAS performance. Increase bids for high-converting keywords/targets and decrease/pause for underperforming ones.\n4.  **A/B Testing:** Dedicate 15-20% of the budget to A/B test different headlines, descriptions, and image variations within ad groups. Rotate creatives to combat ad fatigue.\n5.  **Search Term Expansion:** Regularly add high-performing search terms from broad/phrase match campaigns and automatic campaigns (Walmart) as exact match keywords into dedicated conversion-focused campaigns.\n6.  **Inventory Management:** Coordinate closely with inventory to pause ads for low-stock products to avoid wasted spend and poor customer experience.\n7.  **Performance Monitoring:** Daily monitoring of CTR, CVR, ACOS, and ROAS is critical. Be agile in reallocating budget from underperforming campaigns/ad groups to winning ones.\n8.  **Walmart Specifics:** Leverage Walmart's automatic campaigns heavily for initial discovery, then transition winning terms to manual campaigns. Walmart's bidding options are less granular, so focus on daily budget caps and keyword performance.\n9.  **Brand Store (Amazon):** Ensure the Amazon Brand Store is robust, visually appealing, and provides comprehensive product information, as Sponsored Brands campaigns will drive traffic there."
+}
